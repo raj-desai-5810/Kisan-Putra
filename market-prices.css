@@ -1,0 +1,209 @@
+/* =========================================
+   Market Prices Page Specific Styles
+   ========================================= */
+
+   .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.page-header {
+    margin-top: 120px;
+    padding: 2rem 0;
+}
+
+.page-header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 800px;
+    margin-bottom: 3rem;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    background: var(--bg-surface);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+}
+
+.search-bar {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    background: var(--bg-base);
+    padding: 0.8rem 1.2rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-light);
+}
+
+.search-bar ion-icon {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    width: 100%;
+    outline: none;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.market-select {
+    padding: 0.8rem 1.2rem;
+    background: var(--bg-base);
+    color: var(--text-primary);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-pill);
+    font-size: 0.95rem;
+    font-family: inherit;
+    outline: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* =========================================
+   Market Table
+   ========================================= */
+
+.page-main {
+    margin-top: 3rem;
+    padding-bottom: 6rem;
+}
+
+.table-container {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.market-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.market-table th, .market-table td {
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.market-table th {
+    background: rgba(255, 255, 255, 0.02);
+    font-weight: 500;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.market-table tbody tr {
+    transition: var(--transition);
+}
+
+.market-table tbody tr:hover {
+    background: rgba(139, 92, 246, 0.03);
+}
+
+.market-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Cell Styles */
+.crop-cell {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.crop-icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(139, 92, 246, 0.1);
+    color: var(--accent-light);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.crop-cell strong {
+    display: block;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 1.05rem;
+}
+
+.crop-cell span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.price-val {
+    font-family: monospace;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.trend {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.9rem;
+}
+
+.trend.up {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+}
+
+.trend.down {
+    background: rgba(244, 63, 94, 0.1);
+    color: #f43f5e;
+}
+
+.trend.neutral {
+    background: rgba(148, 163, 184, 0.1);
+    color: #94a3b8;
+}
+
+.btn-sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+}
+
+/* Responsive Table */
+@media (max-width: 1024px) {
+    .market-table th, .market-table td {
+        padding: 1rem;
+    }
+    
+    .table-container {
+        overflow-x: auto;
+    }
+}

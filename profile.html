@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Kisan Putra</title>
+    <meta name="description" content="Manage your farmer profile and farm location details.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="profile.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile active">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container page-main">
+        
+        <div class="profile-layout">
+            
+            <!-- Sidebar Profile Summary -->
+            <aside class="profile-sidebar" data-aos="fade-right">
+                <div class="profile-card">
+                    <div class="avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="User Avatar">
+                        <button class="edit-avatar"><ion-icon name="camera-outline"></ion-icon></button>
+                    </div>
+                    <h2>Rajesh Kumar</h2>
+                    <p class="role">Master Agriculturist</p>
+                    
+                    <div class="stats-row">
+                        <div class="stat">
+                            <strong>14</strong>
+                            <span>Acres</span>
+                        </div>
+                        <div class="stat divider"></div>
+                        <div class="stat">
+                            <strong>3</strong>
+                            <span>Active Crops</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-full"><ion-icon name="create-outline"></ion-icon> Edit Profile</button>
+                    <button class="btn btn-secondary btn-full mt-3"><ion-icon name="log-out-outline"></ion-icon> Sign Out</button>
+                </div>
+
+                <div class="account-status">
+                    <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    <div>
+                        <strong>Verified Account</strong>
+                        <p>Kisan Putra Member since Mar 2024</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Profile Details -->
+            <section class="profile-details" data-aos="fade-left" data-aos-delay="100">
+                
+                <div class="detail-section">
+                    <div class="section-header-small">
+                        <h3>Personal Information</h3>
+                        <button class="btn-text">Edit</button>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-group">
+                            <label>Full Name</label>
+                            <p>Rajesh Kumar</p>
+                        </div>
+                        <div class="info-group">
+                            <label>Email Address</label>
+                            <p>rajesh.kumar@agrilink.in</p>
+                        </div>
+                        <div class="info-group">
+                            <label>Phone Number</label>
+                            <p>+91 98765 43210</p>
+                        </div>
+                        <div class="info-group">
+                            <label>Preferred Language</label>
+                            <p>English, Hindi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <div class="section-header-small">
+                        <h3>Farm Configuration</h3>
+                        <button class="btn-text">Edit</button>
+                    </div>
+                    <div class="info-grid">
+                        <div class="info-group full-width">
+                            <label>Primary Farm Location</label>
+                            <p>Sector 4B, Green Valley District, Northern Agricultural Zone</p>
+                        </div>
+                        <div class="info-group">
+                            <label>Soil Type Profile</label>
+                            <p>Loamy Clay (pH 6.8)</p>
+                        </div>
+                        <div class="info-group">
+                            <label>Irrigation System</label>
+                            <p>Automated Drip Setup</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <div class="section-header-small">
+                        <h3>Platform Preferences</h3>
+                    </div>
+                    
+                    <div class="toggle-group">
+                        <div class="toggle-info">
+                            <h4>SMS Notifications</h4>
+                            <p>Receive critical weather alerts and market price targets via SMS.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+
+                    <div class="toggle-group">
+                        <div class="toggle-info">
+                            <h4>Weather Alerts</h4>
+                            <p>Get instant notifications about severe weather changes.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+
+                    <div class="toggle-group">
+                        <div class="toggle-info">
+                            <h4>Weekly Data Reports</h4>
+                            <p>Get a summary of soil health analysis and crop growth progression.</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>

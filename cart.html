@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Kisan Putra</title>
+    <meta name="description" content="Review your agricultural products and equipment before checkout.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="cart.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="cart-main">
+        <div class="cart-container">
+        
+        <div class="cart-header" data-aos="fade-up">
+            <h1><ion-icon name="cart-outline" style="color: var(--accent-primary);"></ion-icon> Your Cart</h1>
+        </div>
+
+        <div class="cart-layout">
+            
+            <!-- Left Side: Cart Items -->
+            <div class="cart-items-container">
+                
+                <!-- Item 1 -->
+                <div class="cart-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cart-item-image">
+                        <img src="https://images.unsplash.com/photo-1592484432130-1c05d76d49ca?q=80&w=600&auto=format&fit=crop" alt="Premium Wheat Seeds">
+                    </div>
+                    <div class="cart-item-info">
+                        <span class="cart-item-category">Seeds</span>
+                        <h3>Alpha-Yield Wheat Seeds (50kg)</h3>
+                        <div class="cart-item-price">₹ 3,200</div>
+                        
+                        <div class="cart-item-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn" aria-label="Decrease quantity"><ion-icon name="remove-outline"></ion-icon></button>
+                                <input type="number" class="qty-input" value="2" min="1" max="99">
+                                <button class="qty-btn" aria-label="Increase quantity"><ion-icon name="add-outline"></ion-icon></button>
+                            </div>
+                            <button class="btn-remove">
+                                <ion-icon name="trash-outline"></ion-icon> Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="cart-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cart-item-image">
+                        <img src="https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&w=600&auto=format&fit=crop" alt="Bio-Active Soil Enhancer">
+                    </div>
+                    <div class="cart-item-info">
+                        <span class="cart-item-category">Fertilizers</span>
+                        <h3>Bio-Rich NPK Blend (25kg)</h3>
+                        <div class="cart-item-price">₹ 1,850</div>
+                        
+                        <div class="cart-item-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn" aria-label="Decrease quantity"><ion-icon name="remove-outline"></ion-icon></button>
+                                <input type="number" class="qty-input" value="1" min="1" max="99">
+                                <button class="qty-btn" aria-label="Increase quantity"><ion-icon name="add-outline"></ion-icon></button>
+                            </div>
+                            <button class="btn-remove">
+                                <ion-icon name="trash-outline"></ion-icon> Remove
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Cart Summary -->
+            <div class="cart-summary" data-aos="fade-left" data-aos-delay="300">
+                <h2>Order Summary</h2>
+                
+                <div class="summary-row">
+                    <span>Subtotal (3 items)</span>
+                    <span>₹ 8,250</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Charge</span>
+                    <span>₹ 150</span>
+                </div>
+                
+                <div class="summary-row total">
+                    <span>Total Amount</span>
+                    <span>₹ 8,400</span>
+                </div>
+                
+                <button class="btn btn-primary btn-block">
+                    Proceed to Checkout <ion-icon name="arrow-forward-outline"></ion-icon>
+                </button>
+                
+                <div class="secure-checkout">
+                    <ion-icon name="lock-closed-outline"></ion-icon> Secure Encrypted Checkout
+                </div>
+            </div>
+
+        </div>
+        </div>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>

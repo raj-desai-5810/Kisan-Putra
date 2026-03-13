@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisan Putra | Smart Farm Management</title>
+    <meta name="description" content="Kisan Putra - A digital farm management ecosystem providing crop guidance, land analysis, market prices, and weather forecasts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+            <div class="hero-chip">Next-Generation Agri-Tech Platform</div>
+            <h1 class="hero-title">Intelligent Farming For <span class="highlight">Modern Producers</span></h1>
+            <p class="hero-description">
+                Empowering farmers with powerful digital tools to manage crops, analyze land, track markets, and maximize yield. Experience the future of agriculture.
+            </p>
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-primary">Explore Platform</a>
+                <a href="land-review.html" class="btn btn-secondary">Analyze Land</a>
+            </div>
+        </div>
+        <div class="hero-illustration" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+            <div class="glow-sphere"></div>
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?q=80&w=1470&auto=format&fit=crop" alt="Smart Farming Interface Abstract" class="hero-img">
+            <div class="floating-card card-1">
+                <ion-icon name="trending-up-outline"></ion-icon>
+                <div>
+                    <h4>+24% Yield</h4>
+                    <p>Optimized Strategy</p>
+                </div>
+            </div>
+            <div class="floating-card card-2">
+                <ion-icon name="water-outline"></ion-icon>
+                <div>
+                    <h4>Moisture Optimal</h4>
+                    <p>Field Sector A</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services / Category Section -->
+    <section id="services" class="section services-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Platform Capabilities</h2>
+            <p>A complete ecosystem of digital tools built for precision farming.</p>
+        </div>
+        <div class="services-grid">
+            <a href="land-review.html" class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon"><ion-icon name="scan-outline"></ion-icon></div>
+                <h3>Land Review</h3>
+                <p>AI-powered soil & topological analysis from image mapping to determine optimal crops.</p>
+            </a>
+            <a href="crop-strategies.html" class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon"><ion-icon name="flask-outline"></ion-icon></div>
+                <h3>Crop Strategies</h3>
+                <p>Advanced lifecycle guidance covering preparation, seeding, and harvesting techniques.</p>
+            </a>
+            <a href="market-prices.html" class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon"><ion-icon name="bar-chart-outline"></ion-icon></div>
+                <h3>Market Prices</h3>
+                <p>Real-time commodity pricing and 7-day trend forecasts across regional markets.</p>
+            </a>
+            <a href="farm-shop.html" class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon"><ion-icon name="storefront-outline"></ion-icon></div>
+                <h3>Farm Shop</h3>
+                <p>Procure premium seeds, targeted fertilizers, and modern equipment directly.</p>
+            </a>
+            <a href="weather-forecast.html" class="service-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-icon"><ion-icon name="cloudy-night-outline"></ion-icon></div>
+                <h3>Weather Forecast</h3>
+                <p>Hyper-local meteorological data integrated into your crop care scheduling.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Steps Section (Crop Growth Guide) -->
+    <section class="section steps-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Healthy Crop Lifecycle Guide</h2>
+            <p>Sequential methodology for sustainable and high-yield organic farming.</p>
+        </div>
+        <div class="growth-steps">
+            <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="step-number">01</div>
+                <div class="step-image">
+                    <img src="https://images.unsplash.com/photo-1599879782559-0f04eb8c8f8b?q=80&w=600&auto=format&fit=crop" alt="Soil Preparation">
+                </div>
+                <div class="step-content">
+                    <h3>Soil Preparation</h3>
+                    <p>Deep tilling, pH balancing, and organic matter integration to build an optimal root environment.</p>
+                </div>
+            </div>
+            <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="step-number">02</div>
+                <div class="step-image">
+                    <img src="https://images.unsplash.com/photo-1620021674251-8408107cdbe2?q=80&w=600&auto=format&fit=crop" alt="Precision Seeding">
+                </div>
+                <div class="step-content">
+                    <h3>Precision Seeding</h3>
+                    <p>Calculated depth and spacing implementation ensuring uniform germination rates.</p>
+                </div>
+            </div>
+            <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="step-number">03</div>
+                <div class="step-image">
+                    <img src="https://images.unsplash.com/photo-1623594896792-7485f793ae79?q=80&w=600&auto=format&fit=crop" alt="Targeted Irrigation">
+                </div>
+                <div class="step-content">
+                    <h3>Targeted Irrigation</h3>
+                    <p>Micro-drip systems driven by sensory data to minimize waste and prevent water-logging.</p>
+                </div>
+            </div>
+            <div class="step-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="step-number">04</div>
+                <div class="step-image">
+                    <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?q=80&w=600&auto=format&fit=crop" alt="Optimal Harvest">
+                </div>
+                <div class="step-content">
+                    <h3>Optimal Harvest</h3>
+                    <p>Data-timed gathering to ensure maximum nutrient density and market value.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informative Sections -->
+    <section class="info-section">
+        <div class="info-container pattern-bg">
+            <div class="info-content" data-aos="fade-right">
+                <div class="info-chip">Intelligence</div>
+                <h2>Data-Driven Insights for Every Plot</h2>
+                <p>Move beyond guesswork. Kisan Putra aggregates vast meteorological and soil datasets into actionable, daily directives. Understand your micro-climate, monitor nutrient depletion, and deploy resources only exactly where needed.</p>
+                <ul class="feature-list">
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Hyper-local microclimate analysis</li>
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Predictive disease modeling</li>
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Resource utilization tracking</li>
+                </ul>
+            </div>
+            <div class="info-image-wrapper" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1000&auto=format&fit=crop" alt="Farmer using tablet">
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section info-reverse">
+        <div class="info-container">
+            <div class="info-image-wrapper" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1615811361523-6bd03d7748e7?q=80&w=1000&auto=format&fit=crop" alt="Sustainable Agriculture">
+            </div>
+            <div class="info-content" data-aos="fade-left">
+                <div class="info-chip">Sustainability</div>
+                <h2>Generational Soil Health Protection</h2>
+                <p>Modern farming shouldn't compromise tomorrow's yield. Our algorithms prioritize soil regeneration, analyzing pH and microbiome data to recommend organic amendments over synthetic dependencies.</p>
+                <ul class="feature-list">
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Crop rotation planning</li>
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Carbon sequestration metrics</li>
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Microbial biomass optimization</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="info-container pattern-bg">
+            <div class="info-content" data-aos="fade-right">
+                <div class="info-chip">Market Advantage</div>
+                <h2>Direct Economic Empowerment</h2>
+                <p>Bypass opaque supply chains. access live, regional pricing data and connect directly with high-demand wholesale purchasers. Maximize your profit margins through precise timing and informed negotiation.</p>
+                <ul class="feature-list">
+                    <li><ion-icon name="checkmark-circle"></ion-icon> 7-day regional price forecasting</li>
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Automated supply-demand matching</li>
+                    <li><ion-icon name="checkmark-circle"></ion-icon> Historical trend analysis</li>
+                </ul>
+            </div>
+            <div class="info-image-wrapper" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1595844730298-b960fa25fa6c?q=80&w=1000&auto=format&fit=crop" alt="Abstract Data Analysis">
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <!-- Theme Script -->
+    <script src="theme.js"></script>
+</body>
+</html>

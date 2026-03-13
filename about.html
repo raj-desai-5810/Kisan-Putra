@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Kisan Putra</title>
+    <meta name="description" content="Learn more about Kisan Putra, our mission, vision, and features for empowering modern agriculture.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="about.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-main">
+        
+        <!-- Hero Section -->
+        <header class="about-hero" data-aos="fade-down">
+            <div class="hero-content">
+                <h1>Transforming <span class="highlight">Agriculture</span> with Technology</h1>
+                <p>Kisan Putra is a unified digital platform built to empower the agricultural community with intelligence, tools, and actionable insights.</p>
+            </div>
+        </header>
+
+        <!-- About Platform Section -->
+        <section class="about-platform container section" data-aos="fade-up">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>About The Platform</h2>
+                    <p>Farming in the modern era requires modern solutions. Kisan Putra brings together hyper-local data, market trends, and advanced agricultural science to help farmers make better, more profitable decisions.</p>
+                    <p>From pre-planting land analysis to post-harvest market strategies, our platform is designed to be the all-in-one companion for the forward-thinking agriculturist.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a091c?q=80&w=800&auto=format&fit=crop" alt="Smart Farming">
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="mission-section" data-aos="fade-up">
+            <div class="container text-center">
+                <h2>Our Mission</h2>
+                <div class="mission-statement">
+                    <ion-icon name="globe-outline" class="mission-icon"></ion-icon>
+                    <p>"To bridge the gap between traditional agricultural wisdom and modern technological advancement, ensuring food security, sustainable farming practices, and economic prosperity for every farmer."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-overview container section">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2>Platform Features</h2>
+                <p>A comprehensive ecosystem tailored for agricultural success.</p>
+            </div>
+            <div class="features-grid">
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="feature-icon"><ion-icon name="scan-outline"></ion-icon></div>
+                    <h3>Land Review</h3>
+                    <p>AI-driven soil health analysis and customized fertilization strategies.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon"><ion-icon name="leaf-outline"></ion-icon></div>
+                    <h3>Crop Strategies</h3>
+                    <p>Intelligent, season-specific crop planning for maximum yield.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="feature-icon"><ion-icon name="stats-chart-outline"></ion-icon></div>
+                    <h3>Market Prices</h3>
+                    <p>Real-time commodity pricing and historical market trend analysis.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon"><ion-icon name="cart-outline"></ion-icon></div>
+                    <h3>Farm Shop</h3>
+                    <p>Direct access to premium agricultural inputs, tools, and machinery.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="feature-icon"><ion-icon name="cloudy-night-outline"></ion-icon></div>
+                    <h3>Weather Forecast</h3>
+                    <p>Hyper-local meteorological data designed for precise farm scheduling.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Team / Vision Section -->
+        <section class="vision-section container section" data-aos="fade-up">
+            <div class="vision-content text-center">
+                <h2>The Visionary Approach</h2>
+                <p>We see a future where farming is not just viewed as labor, but as a precise, data-driven science. By removing uncertainties related to weather, soil health, and market volatility, we are enabling a new generation of empowered "Agri-preneurs." Our team of agronomists, data scientists, and engineers work relentlessly to ensure that every update brings you closer to an optimized harvest.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>

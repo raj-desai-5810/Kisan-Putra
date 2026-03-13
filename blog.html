@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agriculture Blog | Kisan Putra</title>
+    <meta name="description" content="Read the latest insights, farming techniques, and modern agricultural news.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="blog.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-main">
+        
+        <!-- Header Section -->
+        <header class="blog-header" data-aos="fade-down">
+            <div class="container text-center">
+                <h1>Agriculture <span class="highlight">Insights & Updates</span></h1>
+                <p>Stay informed with the latest modern farming techniques, industry news, and expert tips.</p>
+            </div>
+        </header>
+
+        <!-- Blog Grid -->
+        <section class="blog-section container">
+            
+            <div class="blog-filters" data-aos="fade-up">
+                <button class="pill active">All Articles</button>
+                <button class="pill">Technology</button>
+                <button class="pill">Organic Farming</button>
+                <button class="pill">Soil Health</button>
+                <button class="pill">Irrigation</button>
+            </div>
+
+            <div class="blog-grid">
+                
+                <!-- Post 1 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a091c?q=80&w=600&auto=format&fit=crop" alt="Modern Farming Tech">
+                        <span class="blog-category">Technology</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><ion-icon name="calendar-outline"></ion-icon> March 12, 2024</span>
+                            <span><ion-icon name="person-outline"></ion-icon> Agronomy Team</span>
+                        </div>
+                        <h3>The Rise of AI in Modern Agriculture Practices</h3>
+                        <p>How predictive intelligence is helping farmers optimize resources and significantly increase annual yields across diverse crop types.</p>
+                        <a href="#" class="btn-read-more">Read Full Article <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1416879598555-d22797e88c52?q=80&w=600&auto=format&fit=crop" alt="Irrigation System">
+                        <span class="blog-category">Irrigation</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><ion-icon name="calendar-outline"></ion-icon> March 08, 2024</span>
+                            <span><ion-icon name="person-outline"></ion-icon> Dr. Sharma</span>
+                        </div>
+                        <h3>Smart Drip Irrigation: Saving Water & Money</h3>
+                        <p>A comprehensive guide to implementing automated drip systems to minimize water wastage while maximizing root absorption.</p>
+                        <a href="#" class="btn-read-more">Read Full Article <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?q=80&w=600&auto=format&fit=crop" alt="Soil Health">
+                        <span class="blog-category">Soil Health</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><ion-icon name="calendar-outline"></ion-icon> March 02, 2024</span>
+                            <span><ion-icon name="person-outline"></ion-icon> Research Desk</span>
+                        </div>
+                        <h3>Rebuilding Soil Microbiomes Post-Harvest</h3>
+                        <p>Learn the best crop rotation and cover cropping techniques to restore essential nutrients back into your farmland naturally.</p>
+                        <a href="#" class="btn-read-more">Read Full Article <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1586771107584-569055871b69?q=80&w=600&auto=format&fit=crop" alt="Organic Produce">
+                        <span class="blog-category">Organic Farming</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><ion-icon name="calendar-outline"></ion-icon> Feb 28, 2024</span>
+                            <span><ion-icon name="person-outline"></ion-icon> Eco Farms Inc.</span>
+                        </div>
+                        <h3>Transitioning to 100% Organic Fertilizers</h3>
+                        <p>The step-by-step process of moving away from synthetic chemicals without experiencing a drop in initial production volume.</p>
+                        <a href="#" class="btn-read-more">Read Full Article <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1592484432130-1c05d76d49ca?q=80&w=600&auto=format&fit=crop" alt="Wheat Harvest">
+                        <span class="blog-category">Crop Yield</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><ion-icon name="calendar-outline"></ion-icon> Feb 20, 2024</span>
+                            <span><ion-icon name="person-outline"></ion-icon> Market Analysis</span>
+                        </div>
+                        <h3>Predicting Grain Market Trends for Q3</h3>
+                        <p>An in-depth look at global weather patterns and export data to forecast pricing models for major grain commodities.</p>
+                        <a href="#" class="btn-read-more">Read Full Article <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?q=80&w=600&auto=format&fit=crop" alt="Greenhouse Tech">
+                        <span class="blog-category">Technology</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><ion-icon name="calendar-outline"></ion-icon> Feb 14, 2024</span>
+                            <span><ion-icon name="person-outline"></ion-icon> Tech Review</span>
+                        </div>
+                        <h3>Automated Climate Control in Greenhouses</h3>
+                        <p>Reviewing the latest IoT sensors that automatically adjust humidity and temperature for optimal enclosed growth.</p>
+                        <a href="#" class="btn-read-more">Read Full Article <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </article>
+
+            </div>
+            
+            <div class="load-more">
+                <button class="btn btn-secondary">Load Older Posts</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>

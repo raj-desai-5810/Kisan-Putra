@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Strategies | Kisan Putra</title>
+    <meta name="description" content="Advanced crop lifecycle guidance from soil preparation to harvest.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="crop-strategies.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services" class="active">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html" class="active">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header & Intro Section -->
+    <header class="page-header container">
+        <div class="intro-grid">
+            <div class="intro-text" data-aos="fade-right">
+                <div class="info-chip">Expert Guidance</div>
+                <h1>Advanced Crop Growth Mastery</h1>
+                <p>Welcome to the digital compendium of agricultural strategies. Here, we break down the complex lifecycles of major crops into actionable, phased tactics designed to maximize yield and minimize resource waste.</p>
+                <p>Whether you're dealing with drought-resistant grains or water-intensive cash crops, our AI-curated guides provide the precision needed to adapt to modern climate challenges while protecting your soil health.</p>
+            </div>
+            <div class="intro-image" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1593465103440-b3bba1f40d65?q=80&w=1000&auto=format&fit=crop" alt="Agronomist examining crops">
+            </div>
+        </div>
+    </header>
+
+    <!-- Expandable Crop Rows -->
+    <main class="container page-main">
+        <div class="section-heading" data-aos="fade-up">
+            <h2>Select Crop Paradigm</h2>
+            <p>Click on any primary crop below to reveal the complete, phase-by-phase cultivation methodology.</p>
+        </div>
+
+        <div class="accordion">
+            
+            <!-- Crop 1: Wheat -->
+            <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                <button class="accordion-header" aria-expanded="false">
+                    <div class="crop-title">
+                        <ion-icon name="nutrition-outline"></ion-icon>
+                        <h3>Wheat Strategy</h3>
+                    </div>
+                    <ion-icon name="chevron-down-outline" class="toggle-icon"></ion-icon>
+                </button>
+                <div class="accordion-content">
+                    <div class="strategy-stepper">
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="earth-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>1. Soil Preparation</h4>
+                                <p>Perform deep plowing to a depth of 20-25cm immediately after the previous harvest. Ensure fine tilth and apply organic manure to restore depleted microbiological activity.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="leaf-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>2. Precision Seeding</h4>
+                                <p>Maintain a row spacing of 20-22cm using seed drills. Optimal seed depth is 5cm to guarantee robust root establishment before the first frost.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="water-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>3. Calculated Irrigation</h4>
+                                <p>Provide 4-6 critical irrigations. The crown root initiation (CRI) stage (21 days after sowing) is the most critical for yield determination.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="flask-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>4. Strategic Fertilization</h4>
+                                <p>Apply Nitrogen in three splits to prevent leaching. Basal application of Phosphorus and Potassium based on soil test results.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="cut-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>5. Automated Harvesting</h4>
+                                <p>Harvest when grain moisture drops below 14%. Employ combine harvesters equipped with yield monitors to map field performance for the next cycle.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crop 2: Cotton -->
+            <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                <button class="accordion-header" aria-expanded="false">
+                    <div class="crop-title">
+                        <ion-icon name="snow-outline"></ion-icon>
+                        <h3>Cotton Strategy</h3>
+                    </div>
+                    <ion-icon name="chevron-down-outline" class="toggle-icon"></ion-icon>
+                </button>
+                <div class="accordion-content">
+                    <div class="strategy-stepper">
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="earth-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>1. Soil Preparation</h4>
+                                <p>Requires deep, well-draining soil. Implement ridge and furrow planting to prevent water-logging, which is detrimental to early root growth.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="leaf-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>2. Seeding</h4>
+                                <p>Utilize acid-delinted seeds treated with systemic insecticides. Maintain wide spacing (90x60cm) to allow maximum sunlight penetration to lower bolls.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="water-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>3. Irrigation</h4>
+                                <p>Implement deficit irrigation prior to flowering to encourage deep rooting, switching to frequent, shallow watering during boll formation.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="flask-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>4. Fertilization</h4>
+                                <p>High potassium requirement during boll development. Monitor petiole nutrient levels to adjust mid-season foliar applications.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="cut-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>5. Harvesting</h4>
+                                <p>Apply defoliants when 60% of bolls are open. Mechanical picking should occur during low-humidity hours to preserve lint quality.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crop 3: Soybean -->
+            <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                <button class="accordion-header" aria-expanded="false">
+                    <div class="crop-title">
+                        <ion-icon name="ellipse-outline"></ion-icon>
+                        <h3>Soybean Strategy</h3>
+                    </div>
+                    <ion-icon name="chevron-down-outline" class="toggle-icon"></ion-icon>
+                </button>
+                <div class="accordion-content">
+                    <div class="strategy-stepper">
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="earth-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>1. Soil Preparation</h4>
+                                <p>Conduct minimum tillage to preserve soil moisture. Ensure good seed-to-soil contact while maintaining surface residue for erosion control.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="leaf-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>2. Seeding</h4>
+                                <p>Inoculate seeds with Bradyrhizobium japonicum prior to planting. Target a depth of 3-4cm depending on soil moisture conditions.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="water-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>3. Irrigation</h4>
+                                <p>Highly sensitive to moisture stress during pod filling. Utilize soil moisture sensors to trigger irrigation when depletion reaches 50%.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="flask-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>4. Fertilization</h4>
+                                <p>Primarily rely on biological nitrogen fixation. Supplemental sulfur and molybdenum may be necessary depending on initial soil assays.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="cut-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>5. Harvesting</h4>
+                                <p>Harvest precisely when pod moisture is 13-14% to prevent shattering losses and mechanical damage to the seed coat.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crop 4: Rice -->
+            <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                <button class="accordion-header" aria-expanded="false">
+                    <div class="crop-title">
+                        <ion-icon name="water-outline"></ion-icon>
+                        <h3>Rice (Paddy) Strategy</h3>
+                    </div>
+                    <ion-icon name="chevron-down-outline" class="toggle-icon"></ion-icon>
+                </button>
+                <div class="accordion-content">
+                    <div class="strategy-stepper">
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="earth-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>1. Soil Preparation</h4>
+                                <p>Puddle the field to create a hard standing layer that reduces water percolation. Leveling via laser-guided systems ensures uniform water depth.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="leaf-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>2. Seeding/Transplanting</h4>
+                                <p>Transplant 21-day-old seedlings systematically at 2-3 seedlings per hill, or utilize direct drum-seeding techniques for mechanized operations.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="water-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>3. Irrigation</h4>
+                                <p>Maintain 2-5cm standing water during vegetative phases. Implement Alternate Wetting and Drying (AWD) to reduce methane emissions and water use.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="flask-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>4. Fertilization</h4>
+                                <p>Apply Nitrogen according to Leaf Color Chart (LCC) readings. Ensure adequate Zinc application, a common deficiency in flooded soils.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="cut-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>5. Harvesting</h4>
+                                <p>Drain the field 10 days before maturity. Harvest when 80% of panicles turn straw-colored to minimize grain milling breakage.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Crop 5: Maize -->
+            <div class="accordion-item" data-aos="fade-up" data-aos-delay="500">
+                <button class="accordion-header" aria-expanded="false">
+                    <div class="crop-title">
+                        <ion-icon name="apps-outline"></ion-icon>
+                        <h3>Maize Strategy</h3>
+                    </div>
+                    <ion-icon name="chevron-down-outline" class="toggle-icon"></ion-icon>
+                </button>
+                <div class="accordion-content">
+                    <div class="strategy-stepper">
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="earth-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>1. Soil Preparation</h4>
+                                <p>Deep ripping is essential to break up compaction layers, allowing the taproot to penetrate deeply for drought resilience.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="leaf-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>2. Seeding</h4>
+                                <p>Precision plant at 65,000-85,000 plants per hectare depending on hybrid genetics. Planter down-force automation ensures consistent emergence.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="water-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>3. Irrigation</h4>
+                                <p>Peak water demand occurs during the VT (tasseling) and R1 (silking) stages. Any stress here directly abbreviates kernel formation.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="flask-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>4. Fertilization</h4>
+                                <p>Heavy nitrogen feeder. Utilize side-dressing or fertigation around the V6-V8 growth stages rather than heavy pre-plant applications.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-indicator"><ion-icon name="cut-outline"></ion-icon></div>
+                            <div class="step-detail">
+                                <h4>5. Harvesting</h4>
+                                <p>Combine harvest when grain reaches physical maturity (black layer formation) and moisture drops to 15-20%, drying artificially if necessary.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+        
+        const accordions = document.querySelectorAll('.accordion-header');
+        
+        accordions.forEach(acc => {
+            acc.addEventListener('click', function() {
+                // Toggle active state
+                const isExpanded = this.getAttribute('aria-expanded') === 'true';
+                
+                // Optional: Close others first if you only want one open at a time
+                const allItems = document.querySelectorAll('.accordion-item');
+                const allHeaders = document.querySelectorAll('.accordion-header');
+                
+                allItems.forEach(item => {
+                    if (item !== this.parentElement) {
+                        item.classList.remove('active');
+                    }
+                });
+                
+                allHeaders.forEach(header => {
+                    if (header !== this) {
+                        header.setAttribute('aria-expanded', 'false');
+                        header.nextElementSibling.style.maxHeight = null;
+                    }
+                });
+
+                this.setAttribute('aria-expanded', !isExpanded);
+                
+                const item = this.parentElement;
+                item.classList.toggle('active');
+                
+                // Content expansion logic
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                }
+            });
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>

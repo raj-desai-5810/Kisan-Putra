@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Prices | Kisan Putra</title>
+    <meta name="description" content="Real-time crop market prices and 7-day trend analysis.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="market-prices.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services" class="active">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html" class="active">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header container">
+        <div data-aos="fade-right">
+            <h1>Live Commodity Exchange</h1>
+            <p>Access real-time regional pricing data to calculate optimal sale periods and bypass opaque intermediary margins. Maximize your farm's economic ceiling.</p>
+        </div>
+        
+        <div class="filters" data-aos="fade-left">
+            <div class="search-bar">
+                <ion-icon name="search-outline"></ion-icon>
+                <input type="text" placeholder="Search for a crop...">
+            </div>
+            <select class="market-select">
+                <option value="all">Global Aggregate Market</option>
+                <option value="regional">Regional Spot Market</option>
+                <option value="futures">Futures Exchange</option>
+            </select>
+            <button class="btn btn-primary"><ion-icon name="sync-outline"></ion-icon> Refresh Data</button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container page-main">
+        <!-- Market Data Table -->
+        <div class="table-container" data-aos="fade-up" data-aos-delay="100">
+            <table class="market-table">
+                <thead>
+                    <tr>
+                        <th>Crop Name</th>
+                        <th>Current Price (per Quintal)</th>
+                        <th>Market Location</th>
+                        <th>7 Day Trend</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-aos="fade-up" data-aos-delay="150" data-aos-anchor=".table-container">
+                        <td>
+                            <div class="crop-cell">
+                                <div class="crop-icon"><ion-icon name="nutrition-outline"></ion-icon></div>
+                                <div>
+                                    <strong>Premium Wheat</strong>
+                                    <span>Grade A, Low Moisture</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="price-val">₹ 2,450.00</span></td>
+                        <td>Northern Exchange Hub</td>
+                        <td>
+                            <div class="trend up">
+                                <ion-icon name="trending-up-outline"></ion-icon>
+                                <span>+2.4%</span>
+                            </div>
+                        </td>
+                        <td><button class="btn btn-secondary btn-sm">Sell Target</button></td>
+                    </tr>
+                    
+                    <tr data-aos="fade-up" data-aos-delay="200" data-aos-anchor=".table-container">
+                        <td>
+                            <div class="crop-cell">
+                                <div class="crop-icon"><ion-icon name="snow-outline"></ion-icon></div>
+                                <div>
+                                    <strong>Long Staple Cotton</strong>
+                                    <span>Export Quality</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="price-val">₹ 7,800.00</span></td>
+                        <td>Western Textile Market</td>
+                        <td>
+                            <div class="trend up">
+                                <ion-icon name="trending-up-outline"></ion-icon>
+                                <span>+5.1%</span>
+                            </div>
+                        </td>
+                        <td><button class="btn btn-secondary btn-sm">Sell Target</button></td>
+                    </tr>
+
+                    <tr data-aos="fade-up" data-aos-delay="250" data-aos-anchor=".table-container">
+                        <td>
+                            <div class="crop-cell">
+                                <div class="crop-icon"><ion-icon name="ellipse-outline"></ion-icon></div>
+                                <div>
+                                    <strong>Yellow Soybean</strong>
+                                    <span>Oil Extraction Grade</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="price-val">₹ 4,200.00</span></td>
+                        <td>Central Commodities</td>
+                        <td>
+                            <div class="trend down">
+                                <ion-icon name="trending-down-outline"></ion-icon>
+                                <span>-1.2%</span>
+                            </div>
+                        </td>
+                        <td><button class="btn btn-secondary btn-sm">Sell Target</button></td>
+                    </tr>
+
+                    <tr data-aos="fade-up" data-aos-delay="300" data-aos-anchor=".table-container">
+                        <td>
+                            <div class="crop-cell">
+                                <div class="crop-icon"><ion-icon name="leaf-outline"></ion-icon></div>
+                                <div>
+                                    <strong>Basmati Rice</strong>
+                                    <span>Aged 12 Months</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="price-val">₹ 4,850.00</span></td>
+                        <td>Northern Export Terminal</td>
+                        <td>
+                            <div class="trend neutral">
+                                <ion-icon name="remove-outline"></ion-icon>
+                                <span>0.0%</span>
+                            </div>
+                        </td>
+                        <td><button class="btn btn-secondary btn-sm">Sell Target</button></td>
+                    </tr>
+
+                    <tr data-aos="fade-up" data-aos-delay="350" data-aos-anchor=".table-container">
+                        <td>
+                            <div class="crop-cell">
+                                <div class="crop-icon"><ion-icon name="apps-outline"></ion-icon></div>
+                                <div>
+                                    <strong>Hybrid Maize</strong>
+                                    <span>Feed Quality</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="price-val">₹ 2,050.00</span></td>
+                        <td>Southern Wholesale</td>
+                        <td>
+                            <div class="trend up">
+                                <ion-icon name="trending-up-outline"></ion-icon>
+                                <span>+0.8%</span>
+                            </div>
+                        </td>
+                        <td><button class="btn btn-secondary btn-sm">Sell Target</button></td>
+                    </tr>
+                    
+                    <tr data-aos="fade-up" data-aos-delay="400" data-aos-anchor=".table-container">
+                        <td>
+                            <div class="crop-cell">
+                                <div class="crop-icon"><ion-icon name="flower-outline"></ion-icon></div>
+                                <div>
+                                    <strong>Mustard Seed</strong>
+                                    <span>High Oil Yield</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td><span class="price-val">₹ 5,100.00</span></td>
+                        <td>Western Oilseeds Market</td>
+                        <td>
+                            <div class="trend down">
+                                <ion-icon name="trending-down-outline"></ion-icon>
+                                <span>-0.5%</span>
+                            </div>
+                        </td>
+                        <td><button class="btn btn-secondary btn-sm">Sell Target</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>

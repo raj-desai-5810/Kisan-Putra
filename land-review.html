@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Review | Kisan Putra</title>
+    <meta name="description" content="Upload images of your farmland for AI-powered soil and crop suitability analysis.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="land-review.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services" class="active">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html" class="active">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container page-main">
+        
+        <header class="section-header text-center" data-aos="fade-bottom">
+            <h1>Intelligent Land Review</h1>
+            <p>Upload drone imagery or topological maps. Our AI model will perform a deep analysis of soil conditions, identify potential issues, and suggest optimal crop rotations.</p>
+        </header>
+
+        <!-- Upload Section -->
+        <section class="upload-section" data-aos="zoom-in" data-aos-delay="100">
+            <div class="upload-card" id="dropArea">
+                <div class="upload-icon">
+                    <ion-icon name="cloud-upload-outline"></ion-icon>
+                </div>
+                <h3>Upload Farmland Image</h3>
+                <p>Drag and drop your image here, or click to browse</p>
+                <p class="file-limits">Supported formats: JPG, PNG, HEIC. Max size: 10MB</p>
+                
+                <input type="file" id="file-upload" class="file-input" accept="image/*" hidden>
+                <label for="file-upload" class="btn btn-primary btn-upload">Browse Files</label>
+                
+                <!-- Preview Placeholder (Hidden by default, shown for UI demo) -->
+                <div class="image-preview" style="display: none;">
+                    <img src="" alt="Farmland Preview" id="preview-img">
+                    <button class="btn btn-secondary btn-remove"><ion-icon name="close-outline"></ion-icon> Remove</button>
+                    <button class="btn btn-primary btn-analyze">Analyze Land</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analysis Result Section -->
+        <section class="analysis-result-section" id="analysisResults" style="display: none;">
+            <div class="result-header" data-aos="fade-up">
+                <h2>Analysis Report</h2>
+                <div class="status-badge"><ion-icon name="checkmark-circle"></ion-icon> Scan Complete</div>
+            </div>
+
+            <div class="report-grid">
+                <!-- Topological Overview & Soil Condition -->
+                <div class="report-card primary-report" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">
+                        <ion-icon name="analytics-outline"></ion-icon>
+                    </div>
+                    <div>
+                        <h3>Soil Condition Assessment</h3>
+                        <p class="report-text">Based on your upload, the image shows a relatively flat topological profile with rich, loamy dark soil. There are no immediate signs of severe nutrient deficiency or surface crusting.</p>
+                        
+                        <div class="metric-bar-container mt-3">
+                            <div class="metric-label"><span>Estimated Moisture Retention</span> <span>68%</span></div>
+                            <div class="metric-bar"><div class="fill" style="width: 68%;"></div></div>
+                        </div>
+                        <div class="metric-bar-container">
+                            <div class="metric-label"><span>Organic Matter Indicator</span> <span>High</span></div>
+                            <div class="metric-bar"><div class="fill" style="width: 85%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Land Fertility -->
+                <div class="report-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Land Fertility</h3>
+                    <ul class="suggestion-list">
+                        <li>
+                            <ion-icon name="water-outline" class="text-success"></ion-icon>
+                            <div>
+                                <strong>Good Drainage</strong>
+                                <span>Soil texture indicates adequate water flow without waterlogging.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <ion-icon name="leaf-outline" class="text-success"></ion-icon>
+                            <div>
+                                <strong>High Fertility Potential</strong>
+                                <span>Darker patches suggest rich organic topsoil.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Crop Suggestions -->
+                <div class="report-card" data-aos="fade-up" data-aos-delay="300">
+                    <h3>Crop Suggestions</h3>
+                    <ul class="suggestion-list">
+                        <li>
+                            <ion-icon name="checkmark-circle-outline" class="text-success"></ion-icon>
+                            <div>
+                                <strong>Soybean</strong>
+                                <span>Excellent fit for current moisture levels.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <ion-icon name="checkmark-circle-outline" class="text-success"></ion-icon>
+                            <div>
+                                <strong>Wheat</strong>
+                                <span>Good secondary option for rotation.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Improvement Actions -->
+                <div class="report-card" data-aos="fade-up" data-aos-delay="400">
+                    <h3>Basic Improvement Advice</h3>
+                    <ul class="action-list">
+                        <li>Apply a light layer of nitrogen-rich organic compost before next planting.</li>
+                        <li>Consider shallow tilling to preserve the current healthy soil structure.</li>
+                        <li>Monitor the eastern boundary for potential runoff during heavy rains.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script for interactive demo -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+        
+        // Basic drag and drop visual response
+        const dropArea = document.getElementById('dropArea');
+        const fileInput = document.getElementById('file-upload'); // Corrected ID
+        const analyzeBtn = document.querySelector('.btn-analyze'); // Corrected variable name
+        const previewArea = document.querySelector('.image-preview'); // Added for preview logic
+        const previewImg = document.querySelector('#preview-img'); // Added for preview logic
+        const removeBtn = document.querySelector('.btn-remove'); // Added for preview logic
+        const resultsSection = document.getElementById('analysisResults');
+
+        // Prevent default drag behaviors
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            dropArea.addEventListener(eventName, preventDefaults, false);
+            document.body.addEventListener(eventName, preventDefaults, false);
+        });
+
+        function preventDefaults (e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+
+        // Highlight drop area when item is dragged over it
+        ['dragenter', 'dragover'].forEach(eventName => {
+            dropArea.addEventListener(eventName, () => dropArea.classList.add('highlight'), false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            dropArea.addEventListener(eventName, () => dropArea.classList.remove('highlight'), false);
+        });
+
+        // Handle dropped files
+        dropArea.addEventListener('drop', (e) => {
+            let dt = e.dataTransfer;
+            let files = dt.files;
+            handleFiles(files);
+        });
+
+        // Handle file input selection
+        fileInput.addEventListener('change', function() {
+            handleFiles(this.files);
+        });
+
+        function handleFiles(files) {
+            if (files.length > 0) {
+                let file = files[0];
+                if (file.type.startsWith('image/')) {
+                    let reader = new FileReader();
+                    reader.readAsDataURL(file);
+                    reader.onloadend = function() {
+                        previewImg.src = reader.result;
+                        previewArea.style.display = 'block';
+                        // Hide the other contents
+                        dropArea.querySelector('h3').style.display = 'none';
+                        dropArea.querySelector('p').style.display = 'none';
+                        dropArea.querySelector('.file-limits').style.display = 'none';
+                        dropArea.querySelector('.btn-upload').style.display = 'none';
+                        dropArea.querySelector('.upload-icon').style.display = 'none';
+                    }
+                }
+            }
+        }
+
+        removeBtn.addEventListener('click', () => {
+            fileInput.value = '';
+            previewArea.style.display = 'none';
+            // Show original contents
+            dropArea.querySelector('h3').style.display = 'block';
+            dropArea.querySelector('p').style.display = 'block';
+            dropArea.querySelector('.file-limits').style.display = 'block';
+            dropArea.querySelector('.btn-upload').style.display = 'inline-flex';
+            dropArea.querySelector('.upload-icon').style.display = 'flex';
+        });
+
+        analyzeBtn.addEventListener('click', () => {
+            analyzeBtn.innerHTML = '<ion-icon name="sync-outline" class="spin"></ion-icon> Analyzing...';
+            setTimeout(() => {
+                analyzeBtn.innerHTML = 'Analyze Land';
+                resultsSection.style.display = 'block';
+                // Refresh AOS as dom changes
+                AOS.refresh();
+                resultsSection.scrollIntoView({ behavior: 'smooth' });
+            }, 1500);
+        });
+    </script>
+    
+    <!-- Theme Script -->
+    <script src="theme.js"></script>
+
+</body>
+</html>

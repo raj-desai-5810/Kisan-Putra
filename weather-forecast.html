@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast | Kisan Putra</title>
+    <meta name="description" content="Hyper-local agricultural weather forecasting and meteorological data.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css"> <!-- Global Styles -->
+    <link rel="stylesheet" href="weather-forecast.css">
+    
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand">
+                <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                Kisan Putra
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="#services" class="active">Services <ion-icon name="chevron-down-outline" style="font-size: 0.8em; margin-left: 2px; transform: translateY(2px); display: inline-block;"></ion-icon></a>
+                    <div class="dropdown-menu">
+                        <a href="land-review.html">Land Review</a>
+                        <a href="crop-strategies.html">Crop Strategies</a>
+                        <a href="market-prices.html">Market Prices</a>
+                        <a href="farm-shop.html">Farm Shop</a>
+                        <a href="weather-forecast.html" class="active">Weather Forecast</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="profile.html" class="btn btn-profile">
+                    <ion-icon name="person-circle-outline"></ion-icon>
+                    <span>Profile</span>
+                </a>
+                <button class="btn-theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+                    <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container page-main">
+        
+        <header class="section-header text-center pl-0" data-aos="fade-bottom">
+            <div class="location-badge">
+                <ion-icon name="location-outline"></ion-icon>
+                Farm Sector Alpha, Northern Valley
+            </div>
+            <h1>Agronomic Meteorology</h1>
+            <p>Precise, hyper-local weather models designed specifically to inform irrigation, fertilization, and harvesting schedules.</p>
+        </header>
+
+        <!-- Current Weather Large Card -->
+        <div class="current-weather" data-aos="fade-up" data-aos-delay="100">
+            <div class="weather-main">
+                <div class="weather-icon-large floating">
+                    <ion-icon name="partly-sunny-outline"></ion-icon>
+                </div>
+                <div class="weather-temp">
+                    <h2>28°<span>C</span></h2>
+                    <p>Partly Cloudy</p>
+                    <span class="feels-like">Feels like 30°C</span>
+                </div>
+            </div>
+            
+            <div class="weather-metrics">
+                <div class="metric">
+                    <div class="metric-icon"><ion-icon name="water-outline"></ion-icon></div>
+                    <div class="metric-info">
+                        <span>Humidity</span>
+                        <strong>65%</strong>
+                    </div>
+                </div>
+                <div class="metric">
+                    <div class="metric-icon"><ion-icon name="car-outline"></ion-icon></div>
+                    <div class="metric-info">
+                        <span>Wind Speed</span>
+                        <strong>12 km/h NW</strong>
+                    </div>
+                </div>
+                <div class="metric">
+                    <div class="metric-icon"><ion-icon name="umbrella-outline"></ion-icon></div>
+                    <div class="metric-info">
+                        <span>Rain Probability</span>
+                        <strong>20%</strong>
+                    </div>
+                </div>
+                <div class="metric">
+                    <div class="metric-icon"><ion-icon name="sunny-outline"></ion-icon></div>
+                    <div class="metric-info">
+                        <span>UV Index</span>
+                        <strong>High (7)</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Agricultural Insights Banner -->
+        <div class="insight-banner" data-aos="fade-up" data-aos-delay="200">
+            <div class="insight-icon"><ion-icon name="bulb-outline"></ion-icon></div>
+            <div class="insight-text">
+                <strong>Agronomic Insight:</strong> Favorable conditions for foliar nutrient application today due to moderate humidity and low wind speed. Refrain from deep irrigation as expected cloud cover will reduce evapotranspiration.
+            </div>
+        </div>
+
+        <!-- Weekly Forecast Row -->
+        <section class="weekly-forecast" data-aos="fade-up" data-aos-delay="300">
+            <h3>7-Day Outlook</h3>
+            <div class="forecast-row">
+                
+                <div class="forecast-card active-day">
+                    <span class="day-name">Today</span>
+                    <div class="forecast-icon text-warning">
+                        <ion-icon name="partly-sunny-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">28°</span>
+                        <span class="low">18°</span>
+                    </div>
+                    <span class="rain-chance"><ion-icon name="water"></ion-icon> 20%</span>
+                </div>
+
+                <div class="forecast-card">
+                    <span class="day-name">Mon</span>
+                    <div class="forecast-icon text-warning">
+                        <ion-icon name="sunny-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">30°</span>
+                        <span class="low">19°</span>
+                    </div>
+                    <span class="rain-chance"><ion-icon name="water"></ion-icon> 0%</span>
+                </div>
+
+                <div class="forecast-card">
+                    <span class="day-name">Tue</span>
+                    <div class="forecast-icon text-muted">
+                        <ion-icon name="cloud-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">26°</span>
+                        <span class="low">17°</span>
+                    </div>
+                    <span class="rain-chance"><ion-icon name="water"></ion-icon> 15%</span>
+                </div>
+
+                <div class="forecast-card">
+                    <span class="day-name">Wed</span>
+                    <div class="forecast-icon text-info">
+                        <ion-icon name="rainy-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">24°</span>
+                        <span class="low">16°</span>
+                    </div>
+                    <span class="rain-chance text-info"><ion-icon name="water"></ion-icon> 80%</span>
+                </div>
+
+                <div class="forecast-card">
+                    <span class="day-name">Thu</span>
+                    <div class="forecast-icon text-info">
+                        <ion-icon name="thunderstorm-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">22°</span>
+                        <span class="low">15°</span>
+                    </div>
+                    <span class="rain-chance text-info"><ion-icon name="water"></ion-icon> 90%</span>
+                </div>
+
+                <div class="forecast-card">
+                    <span class="day-name">Fri</span>
+                    <div class="forecast-icon text-warning">
+                        <ion-icon name="partly-sunny-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">25°</span>
+                        <span class="low">16°</span>
+                    </div>
+                    <span class="rain-chance"><ion-icon name="water"></ion-icon> 30%</span>
+                </div>
+
+                <div class="forecast-card">
+                    <span class="day-name">Sat</span>
+                    <div class="forecast-icon text-warning">
+                        <ion-icon name="sunny-outline"></ion-icon>
+                    </div>
+                    <div class="forecast-temps">
+                        <span class="high">28°</span>
+                        <span class="low">17°</span>
+                    </div>
+                    <span class="rain-chance"><ion-icon name="water"></ion-icon> 10%</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <ion-icon name="leaf-outline" class="brand-icon"></ion-icon>
+                    Kisan Putra
+                </a>
+                <p>A next-generation digital farm management ecosystem built to empower modern farmers through intelligence, community, and technology.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Platform</h3>
+                <ul>
+                    <li><a href="land-review.html">Land Review</a></li>
+                    <li><a href="crop-strategies.html">Crop Strategies</a></li>
+                    <li><a href="market-prices.html">Market Prices</a></li>
+                    <li><a href="weather-forecast.html">Weather Forecast</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><ion-icon name="mail-outline"></ion-icon> support@kisanputra.agri</p>
+                <p><ion-icon name="call-outline"></ion-icon> +1 (800) 555-0199</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kisan Putra Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+    </script>
+    <script src="theme.js"></script>
+</body>
+</html>
